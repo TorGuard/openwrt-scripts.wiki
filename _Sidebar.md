@@ -1,4 +1,4 @@
-- [FAQ](https://github.com/TorGuard/openwrt-scripts/wiki#faq) (Frequently Asked Questions)
+- [FAQ](https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions) (Frequently Asked Questions)
   - [How to get source](https://github.com/TorGuard/openwrt-scripts/wiki#how-to-get-source)
   - [How to install torguard openwrt-scripts](https://github.com/TorGuard/openwrt-scripts/wiki#how-to-install-torguard-openwrt-scripts)
   - [How to configure timeoutfix](https://github.com/TorGuard/openwrt-scripts/wiki#how-to-configure-timeoutfix)
