@@ -1,3 +1,4 @@
+![OpenWRT Logo](https://raw.githubusercontent.com/openwrt/openwrt/master/logo.svg)
 # Frequently asked question (FAQ)
 
 ## How to get source
