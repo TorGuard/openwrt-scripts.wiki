@@ -19,7 +19,7 @@
     git fetch
     git pull
     ```
-  - #### download zip/tar.gz
+  - ##### download zip/tar.gz
     - Download zip/tar.gz ([tags](https://github.com/TorGuard/openwrt-scripts/tags)/[releases](https://github.com/TorGuard/openwrt-scripts/releases))
 
 ### How to install torguard openwrt-scripts
@@ -47,7 +47,7 @@ By default, timeoutfix is enabled, here is how you can enable/disable timeoutfix
 1. `uci set torguard.@wireguard_tg0[0].timeoutfix='0'`
 1. `uci commit torguard`
 
-### how to enable timeoutfix
+#### how to enable timeoutfix
 1. `uci set torguard.@wireguard_tg0[0].timeoutfix='1'`
 1. `uci commit torguard`
 
