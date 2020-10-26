@@ -1,1 +1,1 @@
-- [FAQ (Frequently Asked Questions)](https://github.com/TorGuard/openwrt-scripts/wiki#faq)
+## [FAQ (Frequently Asked Questions)](https://github.com/TorGuard/openwrt-scripts/wiki#faq)
