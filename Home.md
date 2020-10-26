@@ -1,7 +1,7 @@
 # Welcome to TorGuard's Openwrt scripts Wiki
 ![OpenWRT Logo](https://raw.githubusercontent.com/openwrt/openwrt/master/logo.svg)
 
-## FAQ
+## FAQ (Frequently Asked Questions)
 ![FAQ (Frequently Asked Questions)](https://i.ibb.co/crWpzmM/faq.png)
 
 ### How to get source
