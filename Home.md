@@ -24,8 +24,8 @@
       - [how to enable apifix](#how-to-enable-apifix)
     - [How to configure apifixtimeout](#how-to-configure-apifixtimeout)
     - [How can I manually upgrade/download my scripts](#how-can-i-manually-upgradedownload-my-scripts)
-      - [Method A - with tgupgrade](#method-a---with-tgupgrade)
-      - [Method B - manually](#method-b---manually)
+      - [Method A - with tgupgrade only scripts](#method-a---with-tgupgrade-only-scripts)
+      - [Method B - with tgsetup removing old configs too](#method-b---with-tgsetup-removing-old-configs-too)
     - [How can I change my torguard server ip](#how-can-i-change-my-torguard-server-ip)
     - [How to configure existing torguard configuration](#how-to-configure-existing-torguard-configuration)
       - [How to show torguard configuration](#how-to-show-torguard-configuration)
@@ -73,18 +73,18 @@ Download zip/tar.gz ([tags](https://github.com/TorGuard/openwrt-scripts/tags)/[r
    ssh root@yourRoutersIP
    ```
 
-1. Download tginstall script and run it
+1. Download tgsetup script and run it
    - with wget
-     1. Download tginstall
+     1. Download tgsetup
 
          ```shell
-         wget -O /usr/bin/tginstall https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginstall
+         wget -O /usr/bin/tgsetup https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tgsetup
          ```
 
-     1. Run tginstall
+     1. Run tgsetup
 
         ```shell
-        chmod +x /usr/bin/tginstall && tginstall
+        chmod +x /usr/bin/tgsetup && tgsetup
         ```
 
    - or with curl
@@ -92,13 +92,13 @@ Download zip/tar.gz ([tags](https://github.com/TorGuard/openwrt-scripts/tags)/[r
      1. Download
 
         ```shell
-        curl -o /usr/bin/tginstall https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginstall
+        curl -o /usr/bin/tgsetup https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tgsetup
         ```
 
-     1. Run tginstall
+     1. Run tgsetup
 
         ```shell
-        chmod +x /usr/bin/tginstall && tginstall
+        chmod +x /usr/bin/tgsetup && tgsetup
         ```
 
 Finished, you should be connected now
@@ -169,7 +169,7 @@ By default, apifix is enabled, here is how you can enable/disable apifix:
 
 ### How can I manually upgrade/download my scripts
 
-#### Method A - with tgupgrade
+#### Method A - with tgupgrade only scripts
 
 1. Run:
 
@@ -177,36 +177,22 @@ By default, apifix is enabled, here is how you can enable/disable apifix:
    tgupgrade
    ```
 
-#### Method B - manually
+#### Method B - with tgsetup removing old configs too
 
 1. Download scripts
    - with curl
 
      ```shell
      # Download/Upgrade tginstall
-     curl -o /usr/bin/tginstall https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginstall
-     # Download/Upgrade tginit
-     curl -o /usr/bin/tginit https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginit
-     # Download/Upgrade tginit-uci-basic
-     curl -o /usr/bin/tginit-uci-basic https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginit-uci-basic
+     curl -o /usr/bin/tgsetup https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tgsetup && chmod +x /usr/bin/tgsetup && /usr/bin/tgsetup
      ```
 
    - with wget
 
      ```shell
-     # Download/Upgrade tginstall
-     wget --no-check-certificate -O /usr/bin/tginstall https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginstall
-     # Download/Upgrade tginit
-     wget --no-check-certificate -O /usr/bin/tginit https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginit
-     # Download/Upgrade tginit-uci-basic
-     wget --no-check-certificate -O /usr/bin/tginit-uci-basic https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tginit-uci-basic
+     # Download/Upgrade tgsetup
+     wget --no-check-certificate -O /usr/bin/tgsetup https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/usr/bin/tgsetup && chmod +x /usr/bin/tgsetup && /usr/bin/tgsetup
      ```
-
-1. make scripts executable:
-
-   ```shell
-   chmod +x /usr/bin/tginit /usr/bin/tginit-uci-basic /usr/bin/tginstall
-   ```
 
 ### How can I change my torguard server ip
 
