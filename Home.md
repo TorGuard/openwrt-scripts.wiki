@@ -18,11 +18,14 @@
         - [Update already existing git sources](#update-already-existing-git-sources)
       - [download zip/tar.gz](#download-ziptargz)
     - [How to install torguard openwrt-scripts](#how-to-install-torguard-openwrt-scripts)
+    - [How to uninstall](#how-to-uninstall)
     - [How to configure apifix](#how-to-configure-apifix)
       - [how to disable apifix](#how-to-disable-apifix)
       - [how to enable apifix](#how-to-enable-apifix)
     - [How to configure apifixtimeout](#how-to-configure-apifixtimeout)
     - [How can I manually upgrade/download my scripts](#how-can-i-manually-upgradedownload-my-scripts)
+      - [Method A - with tgupgrade](#method-a---with-tgupgrade)
+      - [Method B - manually](#method-b---manually)
     - [How can I change my torguard server ip](#how-can-i-change-my-torguard-server-ip)
     - [How to configure existing torguard configuration](#how-to-configure-existing-torguard-configuration)
       - [How to show torguard configuration](#how-to-show-torguard-configuration)
@@ -100,6 +103,16 @@ Download zip/tar.gz ([tags](https://github.com/TorGuard/openwrt-scripts/tags)/[r
 
 Finished, you should be connected now
 
+### How to uninstall
+
+_By default, script will not remove /etc/config/torguard, to enable it, set UNINSTALLCONFIGS var tor to 1 in file /usr/bin/tguninstall_
+
+1. Run
+
+   ```shell
+   tguninstall
+   ```
+
 ### How to configure apifix
 
 If you use configs/server which has expiration of 15 minutes, you can enable other solutions like crontab, default tginstall is using /etc/init.d/tgapi as service.
@@ -155,6 +168,16 @@ By default, apifix is enabled, here is how you can enable/disable apifix:
    ```
 
 ### How can I manually upgrade/download my scripts
+
+#### Method A - with tgupgrade
+
+1. Run:
+
+   ```shell
+   tgupgrade
+   ```
+
+#### Method B - manually
 
 1. Download scripts
    - with curl
@@ -323,7 +346,7 @@ Configuration file path: `/etc/config/torguard`
 
 #### Method A: keep it valid manually
 
-- script will run in an endless loop waiting by default for [60 seconds (1 minutes)](https://github.com/TorGuard/openwrt-scripts/blob/32063c6746b0fe9aac58894a24999d8fca4c1723/usr/bin/tginit#L157) which will keep your connection valid.
+- script will run in an endless loop waiting by default for 60 seconds (1 minutes) which will keep your connection valid.
 - If it expired due to your ISP being offline (you know it if your handshake is present but internet does not work), then you can run same script from any pc or any device as well as you can open the URL in that script in a browser which would immediately activate expired connection without any wireguard config edits or network restart.
 - you can use any PC/Device to activate it, regardless in which in network, it only has to be able to have access to the internet.
 
