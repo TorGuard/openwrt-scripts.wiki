@@ -24,6 +24,7 @@
       - [how to enable apifix](#how-to-enable-apifix)
     - [How to configure apifixtimeout](#how-to-configure-apifixtimeout)
     - [How can I manually upgrade/download my scripts](#how-can-i-manually-upgradedownload-my-scripts)
+      - [Info about wget/curl secure/insecure downloads](#info-about-wgetcurl-secureinsecure-downloads)
       - [Method A - with tgupgrade only scripts](#method-a---with-tgupgrade-only-scripts)
       - [Method B - with tgsetup removing old configs too](#method-b---with-tgsetup-removing-old-configs-too)
     - [How can I change my torguard server ip](#how-can-i-change-my-torguard-server-ip)
@@ -169,6 +170,14 @@ By default, apifix is enabled, here is how you can enable/disable apifix:
 
 ### How can I manually upgrade/download my scripts
 
+#### Info about wget/curl secure/insecure downloads
+
+For secure downloads, you need to [download the certificate](https://raw.githubusercontent.com/TorGuard/openwrt-scripts/master/etc/torguard/cert/ca.crt).
+
+bin | insecure | secure
+:- | :- | :-
+curl | `-k, --insecure` | `--cacert`
+wget | `--no-check-certificate` | `--ca-certificate`
 #### Method A - with tgupgrade only scripts
 
 1. Run:
