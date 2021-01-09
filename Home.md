@@ -1,13 +1,7 @@
 
 # Welcome to TorGuard's Openwrt scripts Wiki
 
----
-
-<a href="https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions"><img src="assets/images/faq.png" width="50"></a>
-<a href="https://torguard.net/"><img src="assets/images/torguard-logo.png" width="200"></a>
-<a href="https://github.com/openwrt/openwrt"><img src="https://raw.githubusercontent.com/openwrt/openwrt/master/logo.svg" width="200"></a>
-
----
+<a href="https://github.com/openwrt/openwrt"><img src="assets/images/openwrt/logo.png" height="50"></a> <a href="https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions"><img src="assets/images/misc/faq.png" height="50"></a> <a href="https://torguard.net/"><img src="assets/images/torguard/logo.png" height="50"></a>
 
 ## ***(Table of Contents)***
 - [Welcome to TorGuard's Openwrt scripts Wiki](#welcome-to-torguards-openwrt-scripts-wiki)
