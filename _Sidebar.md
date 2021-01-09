@@ -1,4 +1,4 @@
-- <a href="https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions"><img src="assets/images/faq.png" width="15"></a> [(Frequently Asked Questions)](https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions)
+- <a href="https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions"><img src="assets/images/misc/faq.png" width="15"></a> [(Frequently Asked Questions)](https://github.com/TorGuard/openwrt-scripts/wiki#faq-frequently-asked-questions)
   - [How to get sources](https://github.com/TorGuard/openwrt-scripts/wiki#how-to-get-sources)
     - [download with git](https://github.com/TorGuard/openwrt-scripts/wiki#download-with-git)
       - [Update already existing git sources](https://github.com/TorGuard/openwrt-scripts/wiki#update-already-existing-git-sources)
